@@ -23,7 +23,7 @@ All eight player race choices are supported. Armor with a different appearance k
 ## Installing
 
 1. Close the game, or unload the old Hoodie plugin first.
-2. Open the player ZIP and copy its **plugins** and **resources** folders into your Ashita folder. Merge them with the folders already there, and replace the Hoodie files when asked.
+2. Open the release ZIP and copy its **plugins** and **resources** folders into your Ashita folder. Merge them with the folders already there, and replace the Hoodie files when asked.
 3. In game, enter `/load hoodie`.
 4. Enter `/hoodie` to open the settings.
 
